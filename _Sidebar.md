@@ -13,6 +13,10 @@
 * [:hammer: Linters](https://github.com/noyamirai/projectteamcreator/wiki/linters)
 * [:globe_with_meridians: Deployment](https://github.com/noyamirai/projectteamcreator/wiki/deployment)
 
+## Team
+* [:cop: Git strategy](https://github.com/noyamirai/projectteamcreator/wiki/git-team)
+* [:trophy: Minimum Viable Product (MVP)](https://github.com/noyamirai/projectteamcreator/wiki/mvp)
+
 ## Server-side
 * [:newspaper: Templating engine](https://github.com/noyamirai/projectteamcreator/wiki/templating)
 * [:floppy_disk: Database structure](https://github.com/noyamirai/projectteamcreator/wiki/database)

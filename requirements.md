@@ -13,16 +13,15 @@ It is important to aim to deliver as many of the “Should Have” requirements 
 
 | Id  | Requirement                                                                                                | Priority    |
 |-----|------------------------------------------------------------------------------------------------------------|-------------|
-| R1  | Users must be able to create an account by signing into the application with their HvA account credentials | Must have   |
-| R2  | Users must be able to add their MBTI type to their account                                                 | Must have   |
-| R3  | Users must be able to add their CMD skills to their account                                                | Must have   |
-| R4  | Users must be able to add their learning skills to their account                                           | Must have   |
-| R5  | Users must be able to see an overview of their classmates                                                  | Must have   |
-| R6  | Users must be able to generate team suggestions based on compatible CMD skills and MBTI types              | Must have   |
-| R7  | Users must be able to see an overview of their current team and its details                                | Must have   |
-| R8  | Users must be able to see whether or not students have worked in a team together before                    | Must have   |
-| R9  | The matching application must be fully responsive on desktop and mobile                                    | Must have   |
+| R1  | Users must be able to create an account with a username, e-mail and password | Must have   |
+| R2  | Students must be able to add their current best CMD skills to their account                                                | Must have   |
+| R3  | Students must be able to add their learning skills to their account                                           | Must have   |
+| R4  | Users must be able to see an overview of all students from a specific class                                                  | Must have   |
+| R5  | Users must be able to change account/profile details                                                  | Must have   |
+| R6  | Teachers must be able to generate team suggestions based on compatible CMD skills              | Must have   |
+| R7  | Users must be able to see an overview of all teams and its details                                | Must have   |
+| R9  | The matching application must be work on mobile                                    | Must have   |
 | R10 | The matching application design must match the CMD brand                                                   | Must have   |
-| R11 | Users (students) should be able to define favorite students they want to work with                         | Should have |
+| R11 | Students should be able to define favorite students they want to work with                         | Could have |
 | R12 | Users could be able to reflect on teamwork within the application                                          | Could have  |
-| R13 | Users (teachers) could be able to grade students' CMD skills within the application                        | Could have  |
+| R13 | Teachers could be able to grade students' CMD skills within the application                        | Would have  |
