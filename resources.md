@@ -1,0 +1,17 @@
+# Resources :books:
+
+- [Best syntax | Markdown guide](https://www.markdownguide.org/basic-syntax/)
+- [Introduction to Node.js](https://nodejs.dev/learn)
+- [Popular Node.Js template engines](https://openbase.com/categories/js/most-popular-nodejs-html-templating-engine-libraries)
+- [EJS package on NPM](https://www.npmjs.com/package/ejs)
+- [Handlebars package on NPM](https://www.npmjs.com/package/handlebars)
+- [A guide into using handlebars with your express js application](https://waelyasmina.medium.com/a-guide-into-using-handlebars-with-your-express-js-application-22b944443b65)
+- [Guide to handlebars templating engine for Node](https://stackabuse.com/guide-to-handlebars-templating-engine-for-node/)
+- [Mongoose](https://mongoosejs.com/docs/)
+- [Mongoose’s Model.Populate() A Tutorial We Newbs Can Understand](https://medium.com/@nicknauert/mongooses-model-populate-b844ae6d1ee7)
+- [Built-in Helpers | Handlebars](https://handlebarsjs.com/guide/builtin-helpers.html)
+- [Using async/await with a forEach loop](https://stackoverflow.com/questions/37576685/using-async-await-with-a-foreach-loop)
+- [async function - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+- [examples/dotenv-nodejs](https://github.com/dotenv-org/examples/tree/master/dotenv-nodejs)
+- [Insert and View Data in Your Cluster](https://docs.atlas.mongodb.com/tutorial/insert-data-into-your-cluster/)
+- [JSON Schema Examples Tutorial](https://www.mongodb.com/basics/json-schema-examples)
