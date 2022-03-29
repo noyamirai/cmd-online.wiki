@@ -21,6 +21,11 @@
 * [:eyes: JavaScript concepts](https://github.com/noyamirai/projectteamcreator/wiki/javascript)
 * [:rainbow: Progressive enhancement](https://github.com/noyamirai/projectteamcreator/wiki/component)
 
+## Topics
+* [:zap: External API: Maijla Ikiz](https://github.com/noyamirai/projectteamcreator/wiki/api)
+* [:no_entry_sign: Error handling: Juliette Groot](https://github.com/noyamirai/projectteamcreator/wiki/error-handling)
+* [:potable_water: Asset compression: Aidan Omwando](https://github.com/noyamirai/projectteamcreator/wiki/asset-compression)
+* [:incoming_envelope: Node Mailer: Tejo van der Burg](https://github.com/noyamirai/projectteamcreator/wiki/node-mailer)
+
 ## Meta 
-* [:stars: Future plans?](https://github.com/noyamirai/projectteamcreator/wiki/future)
 * [:books: Resources](https://github.com/noyamirai/projectteamcreator/wiki/resources)
