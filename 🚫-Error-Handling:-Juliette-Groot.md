@@ -9,4 +9,4 @@ A quote I really liked while doing my research for this topic was "Error handlin
 
 ## Sources:
 - [Definition error handling](https://www.techtarget.com/searchsoftwarequality/definition/error-handling)
-- 
+- [404 image](https://www.the-guild.dev/blog/graphql-error-handling-with-fp)
