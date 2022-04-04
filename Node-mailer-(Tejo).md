@@ -10,7 +10,7 @@ Node-Mailer also falls under the Mit lisence.
 ## Usage
 Before you start writing code in your js you first need to install and require nodemailer.
 For this you need to do **Npm install nodemailer** then you need to require it by typing 
-`const nodemailer = require('nodemailer');`.<br>
+`const nodemailer = require('nodemailer');` in your .js file you want to use it.<br>
 Node-Mailer has 3 staps: Transport setup, mailoptions and sendmail.
 
 ### Transport setup
