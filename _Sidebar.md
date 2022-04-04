@@ -27,7 +27,7 @@
 
 ## Topics
 * [:zap: External API: Maijla Ikiz](https://github.com/noyamirai/projectteamcreator/wiki/api)
-* [:no_entry_sign: Error handling: Juliette Groot](https://github.com/noyamirai/projectteamcreator/wiki/error-handling)
+* [:no_entry_sign: Error handling: Juliette Groot](https://github.com/noyamirai/cmd-online/wiki/Topic:-Error-Handling)
 * [:potable_water: Asset compression: Aidan Omwando](https://github.com/noyamirai/projectteamcreator/wiki/asset-compression)
 * [🔒Password hashing: Aidan Omwando](https://github.com/noyamirai/cmd-online/wiki/%F0%9F%94%92Password-Hashing-Aidan-Omwando)
 * [🔑User authentication: Aidan Omwando]()
