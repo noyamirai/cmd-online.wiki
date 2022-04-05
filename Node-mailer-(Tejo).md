@@ -9,6 +9,9 @@ Node-mailer is the most commonly used node module when it comes to sending e-mai
 Node-mailer can be used for multiple things like: Email conformation, password changing and register confirmation. 
 Node-Mailer also falls under the Mit licence.
 
+***
+
+
 ## Usage
 Before you start writing code in your js you first need to install and require nodemailer.
 For this you need to do `Npm install nodemailer` then you need to require it by typing 
@@ -70,12 +73,17 @@ After that you need to do some basic error handling and finish it with redirecti
                                 res.redirect('/users/login');
                             });
 ```
+
+***
+
 ## Node mailer for mail verification.
 The way i explained node mailer was in a way where you only can send a confirmation mail to the user.
 But you can also send a e-mail verification mail to the user.
 If you want to sent to a verification e-mail to the user you need to give the user a status of inactive whihe logging in.
 Than you need to make a unique url for the user and put it in the mail.
 Then the user clicks the links it makes his acount status to active.
+
+***
 
 
 
