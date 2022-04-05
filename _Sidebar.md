@@ -29,8 +29,8 @@
 * [:zap: External API: Maijla Ikiz](https://github.com/noyamirai/projectteamcreator/wiki/api)
 * [:no_entry_sign: Error handling: Juliette Groot](https://github.com/noyamirai/cmd-online/wiki/%F0%9F%9A%AB-Error-Handling:-Juliette-Groot)
 * [:potable_water: Asset compression: Aidan Omwando](https://github.com/noyamirai/cmd-online/wiki/asset-compression)
-* [🔒Password hashing: Aidan Omwando](https://github.com/noyamirai/cmd-online/wiki/%F0%9F%94%92Password-Hashing-Aidan-Omwando)
-* [🔑User authentication: Aidan Omwando]()
+* [🔒 Password hashing: Aidan Omwando](https://github.com/noyamirai/cmd-online/wiki/%F0%9F%94%92Password-Hashing-Aidan-Omwando)
+* [🔑 User authentication: Aidan Omwando]()
 * [:incoming_envelope: Node Mailer: Tejo van der Burg](https://github.com/noyamirai/cmd-online/wiki/Node-mailer-(Tejo))
 
 ## Meta 
