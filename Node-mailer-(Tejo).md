@@ -36,7 +36,7 @@ Under is a example way to do the transport setup in node.js.
                                 },
                             });
 ```
-## Mailoptions
+### Mailoptions
 In this one your gonna fill in what is gonna come in the mail you want to sent to the user.
 Like the titel and content.
 Also you need to define to who the mail is gonna be send to.
