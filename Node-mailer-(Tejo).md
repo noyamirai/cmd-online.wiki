@@ -1,11 +1,11 @@
-# Node mailer.
+# Nodemailer.
 ![image](https://i1.wp.com/community.nodemailer.com/wp-content/uploads/2015/10/n2-2.png?fit=422%2C360&ssl=1)
 
 ## What is Nodemailer
 Node-mailer is a node module that can send e-mails to the user.
 Node-mailer is the most commonly used node module when it comes to sending e-mails.
 Node-mailer can be used for multiple things like: Email conformation, password changing and register confirmation. 
-Node-Mailer also falls under the Mit lisence.
+Node-Mailer also falls under the Mit licence.
 
 ## Usage
 Before you start writing code in your js you first need to install and require nodemailer.
@@ -14,14 +14,14 @@ For this you need to do `Npm install nodemailer` then you need to require it by 
 Node-Mailer has 3 staps: Transport setup, mailoptions and sendmail.
 
 ### Transport setup
-In het transport setup fase you set up the mail acount from wich the mail will be sent.
+In het transport setup fase you set up the mail account from which the mail will be sent.
 There are multiple services you can sent the mail from Gmail, SMTP, sendmail, SES and stream.
-SMTP and gmail are the most used ones.
+SMTP and Gmail are the most used ones.
 Gmail is the most easiest to use it also comes with a catch.
-Your aplication is most likely a less secured aplication acording to google and gmail does not acept mails from less secure aplications.
-[Luckily there is a slidebar in wich you can choose to enable mails from less secure apps](https://myaccount.google.com/lesssecureapps?pli=1&rapt=AEjHL4Orm9r7oSVMJXSg1_mC3jJ5EGWkbY9nuyT4Xsgt1_SJqDMWaQFDZzenAxi65hzeHE4HVL_hANXUDFQ4lLMHtzGE5j4Egg).
+Your application is most likely a less secured application according to google and Gmail does not accept mails from less secure applications.
+[Luckily there is a sidebar in which you can choose to enable mails from less secure apps](https://myaccount.google.com/lesssecureapps?pli=1&rapt=AEjHL4Orm9r7oSVMJXSg1_mC3jJ5EGWkbY9nuyT4Xsgt1_SJqDMWaQFDZzenAxi65hzeHE4HVL_hANXUDFQ4lLMHtzGE5j4Egg).
 Besides the service you also need to do the auth.
-Wich exist of your emailadress and password you want to use.
+Which exist of your email address and password you want to use.
 Don't forget to put those in your .env file.
 Under is a example way to do the transport setup in node.js.
 ```
@@ -37,9 +37,9 @@ Under is a example way to do the transport setup in node.js.
                             });
 ```
 ### Mailoptions
-In this one your gonna fill in what is gonna come in the mail you want to sent to the user.
-Like the titel and content.
-Also you need to define to who the mail is gonna be send to.
+In this one you’re going to fill in what is going to come in the mail you want to sent to the user.
+Like the title and content.
+Also you need to define to who the mail is going to be send to.
 ```
                             let mailoptions = {
                                 from: 'Cmd-Online',
@@ -54,8 +54,8 @@ Also you need to define to who the mail is gonna be send to.
 ### Sendmail
 The last step is the sendmail.
 This one is the most easy of them all.
-You just need to make a function in wich your gonna use the transporter and send them with the mailoptions.
-After that you need to do some basic error handeling and finish it with redirecting to the login page.
+You just need to make a function in which you’re going to use the transporter and send them with the mailoptions.
+After that you need to do some basic error handling and finish it with redirecting to the login page.
 ```
                             transporter.sendMail(mailoptions, (error, info) => {
                                 if (error) {
