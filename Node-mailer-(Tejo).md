@@ -82,6 +82,7 @@ But you can also send a e-mail verification mail to the user.
 If you want to sent to a verification e-mail to the user you need to give the user a status of inactive whihe logging in.
 Than you need to make a unique url for the user and put it in the mail.
 Then the user clicks the links it makes his acount status to active.
+I did not decided to use this because it may fuck up the entire registration process
 
 ***
 
