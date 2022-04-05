@@ -17,7 +17,7 @@
 * [:calendar: Week 3](https://github.com/noyamirai/cmd-online/wiki/week-3)
 
 ## Individual Topics
-* [:zap: CMS: Maijla Ikiz](https://github.com/noyamirai/projectteamcreator/wiki/cms)
+* [:zap: CMS: Maijla Ikiz](https://github.com/noyamirai/cmd-online/wiki/cms)
 * [:floppy_disk: Database structure (Mongoose): Maijla Ikiz](https://github.com/noyamirai/cmd-online/wiki/database)
 * [:no_entry_sign: Error handling: Juliette Groot](https://github.com/noyamirai/cmd-online/wiki/%F0%9F%9A%AB-Error-Handling:-Juliette-Groot)
 * [:potable_water: Asset compression: Aidan Omwando](https://github.com/noyamirai/cmd-online/wiki/asset-compression)
