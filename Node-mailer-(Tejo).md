@@ -68,7 +68,9 @@ After that you need to do some basic error handeling and finish it with redirect
                                 res.redirect('/users/login');
                             });
 ```
-
+## Node mailer for mail verification.
+The way i explained node mailer was in a way where you only can send a confirmation mail to the user.
+But you can also send a e-mail verification mail to the user.
 
 
 
