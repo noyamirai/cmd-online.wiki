@@ -15,12 +15,12 @@ Node-Mailer has 3 staps: Transport setup, mailoptions and sendmail.
 
 ### Transport setup
 In het transport setup fase you set up the mail acount from wich the mail will be sent.
-There are multiple host you can sent the mail from Gmail, SMTP, sendmail, SES and stream.
+There are multiple services you can sent the mail from Gmail, SMTP, sendmail, SES and stream.
 SMTP and gmail are the most used ones.
 Gmail is the most easiest to use it also comes with a catch.
 Your aplication is most likely a less secured aplication acording to google and gmail does not acept mails from less secure aplications.
 [Luckily there is a slidebar in wich you can choose to enable mails from less secure apps](https://myaccount.google.com/lesssecureapps?pli=1&rapt=AEjHL4Orm9r7oSVMJXSg1_mC3jJ5EGWkbY9nuyT4Xsgt1_SJqDMWaQFDZzenAxi65hzeHE4HVL_hANXUDFQ4lLMHtzGE5j4Egg).
-Besides the host you also need to do the auth.
+Besides the service you also need to do the auth.
 Wich exist of your emailadress and password you want to use.
 Don't forget to put those in your .env file.
 Under is a example way to do the transport setup in node.js.
@@ -36,6 +36,22 @@ Under is a example way to do the transport setup in node.js.
                                 },
                             });
 ```
+## Mailoptions
+In this one your gonna fill in what is gonna come in the mail you want to sent to the user.
+Like the titel and content.
+Also you need to define to who the mail is gonna be send to.
+```
+                            let mailoptions = {
+                                from: 'Cmd-Online',
+                                to: email,
+                                subject: 'Cmd-Online',
+                                text: 'Regegisteert',
+                                html: '<b> Uw registratie bij de cmd-online aplicatie is gelukt <b>',
+
+                            };
+```
+
+
 
 
 
