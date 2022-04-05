@@ -2,7 +2,6 @@
 * [:memo: Ideas & Concept](https://github.com/noyamirai/cmd-online/wiki/concept)
 * [🗣 Job Stories](https://github.com/noyamirai/cmd-online/wiki/story)
 * [:dart: Requirements](https://github.com/noyamirai/cmd-online/wiki/requirements)
-* [📲 Interface](https://github.com/noyamirai/cmd-online/wiki/interface)
 * [🎨 Design & Styling](https://github.com/noyamirai/cmd-online/wiki/design)
 
 ## Configuration
