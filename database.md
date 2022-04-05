@@ -1,6 +1,6 @@
-# Database :floppy_disk:
+# Database structure (Mongoose): Maijla Ikiz :floppy_disk:
 
-For our web-based matching application that creates well balanced teams based on skills of students, we need to be able to store several kinds of data into a database. The database we will be using during this project is called MongoDB.
+For our CMD Online, that creates well balanced teams based on skills of students, we need to be able to store several kinds of data into a database. The database we will be using during this project is called MongoDB.
 
 > MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need - [MongoDB](https://www.mongodb.com/what-is-mongodb)
 
@@ -10,7 +10,7 @@ Because MongoDB is not a traditional relational database, it does not have a sch
 
 ## Models :open_file_folder:
 
-For the CMD team creator I found it important that my database had some kind of structure to it. But since MongoDB has a flexible schema and does not enforce a certain document structure, I installed [Mongoose](https://mongoosejs.com/). 
+For the CMD Online I found it important that the database had some kind of structure to it. But since MongoDB has a flexible schema and does not enforce a certain document structure, I installed [Mongoose](https://mongoosejs.com/). 
 
 Mongoose is a schema-based solution that helps you model your database and basically define what fields a document requires before it gets added into a collection.
 

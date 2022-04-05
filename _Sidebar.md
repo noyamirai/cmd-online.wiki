@@ -6,27 +6,20 @@
 * [🎨 Design & Styling](https://github.com/noyamirai/cmd-online/wiki/design)
 
 ## Configuration
-* [:cop: Version Control](https://github.com/noyamirai/cmd-online/wiki/git)
-* [:bookmark_tabs: Text Editor](https://github.com/noyamirai/cmd-online/wiki/editor)
-* [:computer: Command Line](https://github.com/noyamirai/cmd-online/wiki/cli)
+* [:cop: Git strategy](https://github.com/noyamirai/cmd-online/wiki/git)
 * [:clipboard: Coding standards](https://github.com/noyamirai/cmd-online/wiki/standards)
-* [:hammer: Linters](https://github.com/noyamirai/cmd-online/wiki/linters)
-* [:globe_with_meridians: Deployment](https://github.com/noyamirai/cmd-online/wiki/deployment)
-
-## Team
-* [:cop: Git strategy](https://github.com/noyamirai/cmd-online/wiki/git-strategy)
-* [:trophy: Minimum Viable Product (MVP)](https://github.com/noyamirai/cmd-online/wiki/mvp)
-
-## Server-side
-* [:newspaper: Templating engine](https://github.com/noyamirai/cmd-online/wiki/templating)
-* [:floppy_disk: Database structure](https://github.com/noyamirai/cmd-online/wiki/database)
 
 ## Client-side
-* [:eyes: JavaScript concepts](https://github.com/noyamirai/cmd-online/wiki/javascript)
 * [:rainbow: Progressive enhancement](https://github.com/noyamirai/cmd-online/wiki/component)
 
-## Topics
-* [:zap: External API: Maijla Ikiz](https://github.com/noyamirai/projectteamcreator/wiki/api)
+## Process
+* [:calendar: Week 1](https://github.com/noyamirai/cmd-online/wiki/week-1)
+* [:calendar: Week 2](https://github.com/noyamirai/cmd-online/wiki/week-2)
+* [:calendar: Week 3](https://github.com/noyamirai/cmd-online/wiki/week-3)
+
+## Individual Topics
+* [:zap: CMS: Maijla Ikiz](https://github.com/noyamirai/projectteamcreator/wiki/cms)
+* [:floppy_disk: Database structure (Mongoose): Maijla Ikiz](https://github.com/noyamirai/cmd-online/wiki/database)
 * [:no_entry_sign: Error handling: Juliette Groot](https://github.com/noyamirai/cmd-online/wiki/%F0%9F%9A%AB-Error-Handling:-Juliette-Groot)
 * [:potable_water: Asset compression: Aidan Omwando](https://github.com/noyamirai/cmd-online/wiki/asset-compression)
 * [🔒 Password hashing: Aidan Omwando](https://github.com/noyamirai/cmd-online/wiki/%F0%9F%94%92Password-Hashing-Aidan-Omwando)

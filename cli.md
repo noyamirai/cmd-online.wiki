@@ -1,5 +1,0 @@
-# Command Line :computer:
-
-Thankfully, Apple already has a terminal emulator by default to provide a command line interface. The Terminal can easily be found by searching for it in the spotlight. There are other command-line interfaces out there I could download that add more features, but I personally barely use the Terminal so I did not find that necessary. As explained in [Version Control](https://github.com/noyamirai/projectteamcreator/wiki/git), I have used the Command Line for Git before, but since I prefer **seeing** things in a visual manner, I use a Git GUI.
-
-When I do have to use the Command Line, during back-end development for example, I mostly use the terminal directly through Visual Studio Code. That way I am always inside the correct folder and don't have to do the navigation part first. If I need to find certain prompts I usually just Google them and copy paste said prompt. During back-end development I also only use a few prompts for Node.js, but other than that I don't use it much.

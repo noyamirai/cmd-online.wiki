@@ -1,7 +1,0 @@
-# Text Editor :bookmark_tabs:
-
-I recently switched from Atom to Visual Studio Code. The main reason I decided to drop Atom was because it often just did not work the way I wanted or expected it to. I personally felt like Atom was perfect for only HTML and CSS, you do not really need much other than a formatter. After I (finally) learned Javascript I started to experience inefficiency. Navigation in general felt tedious especially when working with Javascript. I also did not like the Atom Git GUI much and basically just used my default Git GUI (Fork).
-
-All my coworkers, and even friends from school, suggested Visual Studio Code. It has a lot of customization and personalization options and many extensions/plugins. So, I tried it out and I admit, I do prefer it a lot more (I did however install an extenstion that basically allows me to use the same keybinds from Atom in Visual Studio Code hehe). I personally like the UI on Visual Studio Code more than Atom. Atom's UI felt very basic. Another neat feature I like about Visual Studio Code is the Markdown support and how you can preview your .md file. 
-
-Navigating, the overal structure, Git integration and moore features of Visual Studio Code have won me over.
