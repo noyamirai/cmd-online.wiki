@@ -14,7 +14,7 @@
 * [:globe_with_meridians: Deployment](https://github.com/noyamirai/cmd-online/wiki/deployment)
 
 ## Team
-* [:cop: Git strategy](https://github.com/noyamirai/cmd-online/wiki/git-team)
+* [:cop: Git strategy](https://github.com/noyamirai/cmd-online/wiki/git-strategy)
 * [:trophy: Minimum Viable Product (MVP)](https://github.com/noyamirai/cmd-online/wiki/mvp)
 
 ## Server-side
