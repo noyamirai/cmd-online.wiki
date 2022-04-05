@@ -71,9 +71,13 @@ After that you need to do some basic error handling and finish it with redirecti
 ## Node mailer for mail verification.
 The way i explained node mailer was in a way where you only can send a confirmation mail to the user.
 But you can also send a e-mail verification mail to the user.
+If you want to sent to a verification e-mail to the user you need to give the user a status of inactive whihe logging in.
+Than you need to make a unique url for the user and put it in the mail.
+Then the user clicks the links it makes his acount status to active.
 
 
 
 
 ## Sources
 * [From node-mailer](https://i1.wp.com/community.nodemailer.com/wp-content/uploads/2015/10/n2-2.png?fit=422%2C360&ssl=1)
+* [user verfication](https://betterprogramming.pub/how-to-create-a-signup-confirmation-email-with-node-js-c2fea602872a)
