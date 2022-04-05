@@ -51,7 +51,23 @@ Also you need to define to who the mail is gonna be send to.
                             };
 ```
 
-
+### Sendmail
+The last step is the sendmail.
+This one is the most easy of them all.
+You just need to make a function in wich your gonna use the transporter and send them with the mailoptions.
+After that you need to do some basic error handeling and finish it with redirecting to the login page.
+```
+                            transporter.sendMail(mailoptions, (error, info) => {
+                                if (error) {
+                                    return console.log(error),
+                                    res.json({
+                                        error: error,
+                                        message: 'er gaat hier iets fout',
+                                    });
+                                }
+                                res.redirect('/users/login');
+                            });
+```
 
 
 
