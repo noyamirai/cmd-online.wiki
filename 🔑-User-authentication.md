@@ -84,5 +84,5 @@ router.get(`/courses`, ensureAuthenticated, (req, res) => {
 ```
 # Sources
 [Documentation for Passport.js](https://www.passportjs.org/concepts/authentication/)
-
+[Protected routes](https://morioh.com/p/88d350eef785)
 
