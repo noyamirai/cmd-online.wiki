@@ -15,7 +15,7 @@ app.use(passport.initialize());
 app.use(passport.session());
 ```
 ### Local strategy
-Now we can start writing the code for user authentication, here is an example of how your code can look like. We start by specifying which authentication strategy we are using. Next we check the username the user filled in in the input field to see if it matches any username within the database, if the username isn't found a message will display saying that that username has not been registered. When a user **is** found it will check if the input password matches the password within the database, when the passwords match the user logs in and a session is established it does this by serializing the user ID, if the user reloads the page or change pages the **ID** is used to find the user and maintain the session 
+Now we can start writing the code for user authentication, here is an example of how your code can look like. We start by specifying which authentication strategy we are using. Next we check the username the user filled in in the input field to see if it matches any username within the database, if the username isn't found a message will display saying that that username has not been registered. When a user **is** found it will check if the input password matches the password within the database, when the passwords match the user logs in and a session is established it does this by serializing the user ID, if the user reloads the page or change pages the **ID** is used to find the user and maintain the session. 
 
 ```javascript
 const localStrategy = require('passport-local').Strategy;
@@ -57,9 +57,30 @@ passport.use(
             done(err, user);
         });
     });
-
+router.post('/login', (req, res, next) => {
+    let errors = [];
+    passport.authenticate('local', {
+        successRedirect: '/',
+        failureRedirect: '/users/login',
+    })(req, res, next);
+    errors.push({ msg: 'email not found' });
+});
 ```
 ### Protecting routes
-We'll need to protect the routes, in order to ensure visitors to our web app don't have access to pages only logged in users have access to.
+We'll need to protect the routes, in order to ensure visitors to our web app don't have access to pages only logged in users have access to. we do this by checking if the person viewing the web app is authenticated:
+```javascript
+ensureAuthenticated: function(req, res, next) {
+        if (req.isAuthenticated()) {
+            return next();
+        }
+        res.redirect('/users/login');
+    }
+```
+And adding `ensureAuthenticated` to our `router.get`. Now if the user tries to access this route without logging in it will redirect to the login page.
+```javascript
+router.get(`/courses`, ensureAuthenticated, (req, res) => {
+
+} 
+```
 
 
