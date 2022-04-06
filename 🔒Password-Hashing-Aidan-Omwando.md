@@ -7,7 +7,7 @@ Hashing on it's own is a one-way function that scrambles data, it takes plain te
 ## Argon2
 I chose Argon2 because Bcrypt had a build error and Bcrypt.js had a build that was failing, as a result my lecturer advised me to look for an alternative and the module that resembles Bcrypt the most is Argon2. Like Bcrypt Argon2 uses "Salt" which adds a few random characters, that are unknown, to your password, in addition they are run through a hashing function.
 
-##Code examples##
+## Code examples
 Here I hash the password that is in the `password` with the hashLength of 10 characters. **NOTE** The salt is automatically applied.
 
 ```
