@@ -32,3 +32,5 @@ try {
   // internal failure
 }
 ```
+# Sources
+* [Password hashing]( https://github.com/ranisalt/node-argon2/wiki/Migrating-from-another-hash-function)
