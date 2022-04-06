@@ -19,6 +19,28 @@ In this example we used the if statement to check if all the fields are filled i
  }
 ```
 
+Here you can see that we used the if else statement again to check if the account already existed. By rendering all the data and checking if it already exists. If so, you will get a error message that says 'This email is already in use'.
+
+```javascript
+} else {
+        User.findOne({ email: email })
+            .then(async user => {
+                if (user) {
+                    errors.push({ msg: 'This email is already in use' });
+                    res.render('./register', {
+                        errors,
+                        name,
+                        username,
+                        email,
+                        password,
+                        password2,
+                        type,
+                        bannerTitle: 'Inloggen',
+                        bannerSubtitle: 'CMD Online'
+                    });
+ }
+```
+
 
 ## Sources:
 - [Definition error handling](https://www.techtarget.com/searchsoftwarequality/definition/error-handling)
