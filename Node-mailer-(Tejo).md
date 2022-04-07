@@ -77,15 +77,24 @@ After that you need to do some basic error handling and finish it with redirecti
 ***
 
 ## Node mailer for mail verification.
-The way i explained node mailer was in a way where you only can send a confirmation mail to the user.
+The way I explained node mailer was in a way where you only can send a confirmation mail to the user.
 But you can also send a e-mail verification mail to the user.
-If you want to sent to a verification e-mail to the user you need to give the user a status of inactive whihe logging in.
+If you want to send to a verification e-mail to the user you need to give the user a status of inactive while logging in.
 Than you need to make a unique url for the user and put it in the mail.
-Then the user clicks the links it makes his acount status to active.
+Then the user clicks the links it makes his account status to active.
 I did not decided to use this because it may ruin the entire registration process.
 
 ***
+## Nodemailer review
+I want to go quickly over my experience with nodemailer with the strong and the weak points of it.
 
+### Strong points
+* Very versatile in usage.
+* Easy to learn.
+
+### Weak points
+* Transport by sttp can be quite confusing.
+* Transport by google can be quite annoying because of the low sequirity aplication rule.
 
 
 
