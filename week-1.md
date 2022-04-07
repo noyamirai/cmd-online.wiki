@@ -8,7 +8,7 @@ After our little feature tour, everyone was impressed with Maijla's feature. Not
 
 ---
 
-After picking a base concept and feature for the team project, we continued by defining which other features the app needed. Maijla explained in full detail what are vision was and what was still missing. This little brainstorming session concluded in the following features that were needed in order to create a Minimal Viable Product (MVP): 
+After picking a base concept and feature for the team project, we continued by defining which other features the app needed. Maijla explained in full detail what her vision was and what was still missing. This little brainstorming session concluded in the following features that were needed in order to create a Minimal Viable Product (MVP): 
 
 - Create account
 - Login
