@@ -2,7 +2,7 @@
 
 During the second week a lot of refactoring was done. Since we had a working create account and login feature, the different user models had to be adjusted.
 
-In preperation of our profile setup feature, meaning the assignment of classes and courses to a student/teacher object, some other models had to be updated as well.
+In preparation of our profile setup feature, meaning the assignment of classes and courses to a student/teacher object, some other models had to be updated as well.
 
 Once the database structure was up-to-date for the new features, our team could start implementing server-side logic for the new features.
 
